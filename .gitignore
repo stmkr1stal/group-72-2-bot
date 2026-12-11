@@ -206,4 +206,6 @@ pip-selfcheck.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python,venv,visualstudiocode
 
-.db
+bot.db
+database/bot.db
+*.db
